@@ -2,10 +2,10 @@
 
 A 100% offline Flutter Android app for managing **deposits (RD & FD)**, **loans**, **EMI calculations**, and **month-by-month payment/deposit tracking**.
 
-## Built APK
+## Download APK
 
-- **Installable APK:** `/home/antigravity/FinTrack-v1.0.0.apk`
-- **Build output:** `build/app/outputs/flutter-apk/app-release.apk`
+- **Direct Download (Android):** [FinTrack-v1.0.0.apk](https://github.com/bipul002/fintrack-app/raw/releases/FinTrack-v1.0.0.apk) (50.8 MB)
+- **SHA-256:** `c5b5c9881f837de1c35c5e380beb17db53513575ab1f373b0a508ef07f6ab8ab`
 - **Package ID:** `com.fintrack.app.fintrack_apk`
 - **Version:** `1.0.0` (versionCode `1`)
 - **Supported Android versions:** Android 7.0 (`minSdk 24`) to Android 16 (`targetSdk 36`)
